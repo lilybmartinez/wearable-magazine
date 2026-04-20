@@ -1,0 +1,80 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cream: #F7F5F0;
+  --cream-dark: #F0EDE6;
+  --ink: #1a1a18;
+  --ink-light: #444441;
+  --muted: #888780;
+  --faint: #B4B2A9;
+  --border: #e8e6e0;
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'Jost', sans-serif;
+}
+
+html {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 300;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+[data-mood="Minimal"] {
+  --cream: #F7F5F0;
+  --cream-dark: #F0EDE6;
+  --ink: #1a1a18;
+  --border: #e8e6e0;
+  --muted: #888780;
+  --faint: #B4B2A9;
+  transition: all 0.6s ease;
+}
+
+[data-mood="Bold"] {
+  --cream: #0D0D0B;
+  --cream-dark: #1a1a18;
+  --ink: #F7F5F0;
+  --border: #333331;
+  --muted: #888780;
+  --faint: #5F5E5A;
+  transition: all 0.6s ease;
+}
+
+[data-mood="Dreamy"] {
+  --cream: #F0EBF5;
+  --cream-dark: #E0D5EB;
+  --ink: #2C1A3A;
+  --border: #C9B8D9;
+  --muted: #7B6B8A;
+  --faint: #B4A4C4;
+  transition: all 0.6s ease;
+}
+
+[data-mood="Power"] {
+  --cream: #0C1829;
+  --cream-dark: #162338;
+  --ink: #E6F1FB;
+  --border: #1E3A5F;
+  --muted: #85B7EB;
+  --faint: #378ADD;
+  transition: all 0.6s ease;
+}
